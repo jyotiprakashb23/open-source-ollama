@@ -1,3 +1,6 @@
-.venv312
-document/*
-.vscode
+/documents/*
+!/documents/.gitkeep
+.venv/
+.venv312/
+.vscode/
+.ipynb_checkpoints/
