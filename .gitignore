@@ -4,3 +4,4 @@
 .venv312/
 .vscode/
 .ipynb_checkpoints/
+/rag_documents/*
