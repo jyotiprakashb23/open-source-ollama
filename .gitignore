@@ -6,3 +6,4 @@
 .ipynb_checkpoints/
 /rag_documents/*
 .env
+__pycache__/
