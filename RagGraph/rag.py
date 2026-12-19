@@ -7,6 +7,9 @@ from langchain_chroma import Chroma
 from langchain_ollama import OllamaEmbeddings
 from dotenv import load_dotenv
 
+
+ 
+load_dotenv()
 # ----- Settings ------
 PROJECT_ROOT =Path(__file__).resolve().parent.parent
 DOCUMENTS_DIR = PROJECT_ROOT / "rag_documents"
@@ -17,8 +20,7 @@ RESULTS_COUNT = 3
 EMBEDDING_MODEL = os.getenv("RAG_EMBED_MODEL", "nomic-embed-text")
 
 #----- Functions ------
- 
-load_dotenv()
+
 #  --------------------- Load docuements function --------------------------
 def load_documents_from_directory(directory: Path) -> list[Document]:
     """Read every non-empty .txt and .md file in a folder """
