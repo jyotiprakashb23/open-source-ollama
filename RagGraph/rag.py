@@ -44,8 +44,8 @@ def load_documents_from_directory(directory: Path) -> list[Document]:
             )
         )
 
-        if not documents:
-            raise ValueError(f"No valid documents found in directory {directory}.")
+    if not documents:
+        raise ValueError(f"No valid documents found in directory {directory}.")
 
     return documents
 
